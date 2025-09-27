@@ -1,0 +1,20 @@
+<h2>Report Sheet (Class: {{class_name}})</h2>
+<table border=1>
+  <tr>
+    <th>Student</th><th>Subject</th><th>CA</th><th>Exam</th><th>Total</th>
+    <th>Subject Highest Score</th><th>Subject Lowest Score</th>
+    <th>Subject Average</th><th>Grade</th><th>Subject Position</th>
+  </tr>
+  {% for r in report_data %}
+  <tr>
+    <td>{{r.student}}</td><td>{{r.subject}}</td>
+    <td>{{r.ca}}</td><td>{{r.exam}}</td><td>{{r.total}}</td>
+    <td>{{r.subject_highest_score}}</td>
+    <td>{{r.subject_lowest_score}}</td>
+    <td>{{r.subject_average}}</td>
+    <td>{{r.grade}}</td>
+    <td>{{r.subject_position}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<a href="/">Back</a>

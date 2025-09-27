@@ -1,0 +1,15 @@
+<h2>Enter Results</h2>
+<form method="post">
+  Student:
+  <select name="student_id">
+    {% for s in students %}<option value="{{s[0]}}">{{s[1]}} ({{s[2]}})</option>{% endfor %}
+  </select>
+  Subject:
+  <select name="subject_id">
+    {% for s in subjects %}<option value="{{s[0]}}">{{s[1]}}</option>{% endfor %}
+  </select>
+  CA: <input name="ca" type="number">
+  Exam: <input name="exam" type="number">
+  <button>Save</button>
+</form>
+<a href="/">Back</a>

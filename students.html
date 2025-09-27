@@ -1,0 +1,12 @@
+<h2>Students</h2>
+<form method="post">
+  Name: <input name="name">
+  Class: <input name="class">
+  <button>Add</button>
+</form>
+<ul>
+  {% for s in students %}
+    <li>{{s[1]}} - {{s[2]}}</li>
+  {% endfor %}
+</ul>
+<a href="/">Back</a>
